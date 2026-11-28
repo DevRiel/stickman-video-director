@@ -6,3 +6,30 @@ node_modules/
 __pycache__/
 *.pyc
 autopilot-work/
+
+# Installed agent skills and runtimes
+.agents/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Environment and API credentials
+.env
+.env.*
+!.env.example
+
+# Generated videos
+output/
+outputs/
+renders/
+
+# Temporary files
+temp/
+tmp/
+*.log
