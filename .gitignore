@@ -33,3 +33,23 @@ renders/
 temp/
 tmp/
 *.log
+# Local credentials and Python/tool caches
+*.pem
+*.key
+*.p12
+*.pfx
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.tmp
+
+# Generated project media; source metadata and series bibles remain visible
+/projects/**/*.mp4
+/projects/**/*.mov
+/projects/**/*.mp3
+/projects/**/*.wav
+/projects/**/*.png
+/projects/**/*.jpg
+/projects/**/*.jpeg
+/projects/**/*.zip

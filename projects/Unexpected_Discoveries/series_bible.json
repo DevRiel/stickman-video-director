@@ -1,0 +1,36 @@
+{
+  "series": "Unexpected Discoveries",
+  "language": "Tagalog",
+  "visual_style": "Cinematic hand-drawn 2D, warm teal and amber, expressive white circular heads and white gloves",
+  "narrator": "fil-PH-AngeloNeural",
+  "characters": [
+    {
+      "id": "scientist_fleming",
+      "reference": "Episode_001/assets/references/scientist.png",
+      "note": "Stylized illustrative depiction"
+    }
+  ],
+  "locations": [
+    {
+      "id": "laboratory_1928",
+      "reference": "Episode_001/assets/references/laboratory.png"
+    }
+  ],
+  "props": [
+    {
+      "id": "petri_dish",
+      "reference": "Episode_001/assets/references/petri_dish.png"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "001",
+      "topic": "The discovery and development of penicillin",
+      "year_discovery": 1928
+    }
+  ],
+  "unresolved_plot_points": [],
+  "used_topics": [
+    "penicillin discovery"
+  ]
+}
